@@ -1,0 +1,39 @@
+{
+  "Findings": [
+    {
+      "Id": "f-001",
+      "Type": "UnauthorizedAccess:EC2/SSHBruteForce",
+      "Severity": 8.0,
+      "Title": "EC2 instance i-0aaa is being brute-forced over SSH",
+      "Resources": [{"Type": "Instance", "Id": "i-0aaa"}]
+    },
+    {
+      "Id": "f-002",
+      "Type": "UnauthorizedAccess:EC2/SSHBruteForce",
+      "Severity": 5.0,
+      "Title": "Repeated SSH failures against i-0aaa",
+      "Resources": [{"Type": "Instance", "Id": "i-0aaa"}]
+    },
+    {
+      "Id": "f-003",
+      "Type": "Recon:EC2/PortProbeUnprotectedPort",
+      "Severity": 2.0,
+      "Title": "Port probe against i-0aaa",
+      "Resources": [{"Type": "Instance", "Id": "i-0aaa"}]
+    },
+    {
+      "Id": "f-004",
+      "Type": "Policy:S3/BucketPublicAccessGranted",
+      "Severity": 6.5,
+      "Title": "Bucket made public",
+      "Resources": [{"Type": "S3Bucket", "Id": "reports-bucket"}]
+    },
+    {
+      "Id": "f-005",
+      "Type": "Stealth:IAMUser/CloudTrailLoggingDisabled",
+      "Severity": 9.0,
+      "Title": "Trail logging disabled",
+      "Resources": []
+    }
+  ]
+}
